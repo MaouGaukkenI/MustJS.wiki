@@ -12,6 +12,26 @@ Creates a compacting recipe.
 - **Heat:** may require heated, superheated, or no heat.
 
 - **Typical use:** turning nuggets into ingots.
+
+- **Code:**
+```javascript
+compacting(
+	e,
+	itemOutput("minecraft:iron_ingot"),
+	[
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget"),
+		itemInput("minecraft:iron_nugget")
+	],
+	false
+);
+```
 ---
 ## Crushing
 
@@ -27,6 +47,21 @@ Creates a crushing recipe.
 -   **Time:** defined in ticks.
     
 -   **Typical use:** `cobblestone → gravel`.
+
+-   **Code:**
+    
+
+```javascript
+crushing(
+e,
+	[
+		itemOutput("minecraft:gravel"),
+		itemOutputChance("minecraft:flint", 0.25)
+	],
+	itemInput("minecraft:cobblestone"),
+	200
+);
+```
 ---
 ## Cutting
 
@@ -41,6 +76,18 @@ Creates a cutting recipe.
 -   **Time:** defined in ticks.
     
 -   **Typical use:** `logs → planks`.
+
+-   **Code:**
+    
+
+```javascript
+cutting(
+	e,
+	itemOutput("minecraft:oak_planks"),
+	itemInput("minecraft:oak_log"),
+	100
+);
+```
 ---
 ## Deploying
 
@@ -57,6 +104,18 @@ Creates a deploying recipe.
 -   **Keep:** defines if the held item is consumed or kept.
 
 -   **Typical use:** `andesite alloy(held) + log(base) → andesite casing`.
+
+-   **Code:**
+
+```javascript
+deploying(
+	e,
+	itemOutput("minecraft:iron_door"),
+	itemInput("minecraft:iron_ingot"),
+	itemInput("minecraft:stick"),
+	true
+);
+```
 ---
 ## Emptying
 
@@ -69,6 +128,18 @@ Creates an emptying recipe.
 -   **Input:** item containing fluid.
     
 -   **Typical use:** `water bucket → empty bucket + water`.
+
+-   **Code:**
+    
+
+```javascript
+emptying(
+	e,
+	itemOutput("minecraft:bucket"),
+	fluidOutput("minecraft:water", 1000),
+	itemInput("minecraft:water_bucket")
+);
+```
 ---
 ## Filling
 
@@ -83,6 +154,18 @@ Creates a filling recipe.
 -   **Fluid:** liquid used in the process.
     
 -   **Typical use:** `glass bottle + honey → honey bottle`.
+
+-   **Code:**
+    
+
+```javascript
+filling(
+	e,
+	itemOutput("minecraft:honey_bottle"),
+	itemInput("minecraft:glass_bottle"),
+	fluidInput("create:honey", 250)
+);
+```
 ---
 ## Haunting
 
@@ -95,6 +178,17 @@ Creates a haunting recipe.
 -   **Input:** a single ingredient.
     
 -   **Typical use:** `sand → soul sand`.
+
+-   **Code:**
+    
+
+```javascript
+haunting(
+	e,
+	[itemOutput("minecraft:soul_sand")],
+	itemInput("minecraft:sand")
+);
+```
 ---
 ## Item Application
 
@@ -107,6 +201,18 @@ Creates an item application recipe.
 -   **Input:** base block + applied item.
     
 -   **Typical use:** `andesite alloy applied to log → andesite casing`.
+
+-   **Code:**
+    
+
+```javascript
+item_application(
+	e,
+	itemOutput("minecraft:grass_block"),
+	itemInput("minecraft:dirt"),
+	itemInput("minecraft:wheat_seeds")
+);
+```
 ---
 ## Mechanical Crafting
 
@@ -121,6 +227,26 @@ Creates a mechanical crafting recipe.
 -   **Pattern:** grid of strings representing the recipe.
     
 -   **Typical use:** advanced crafting of tools or machines.
+
+-   **Code:**
+    
+
+```javascript
+mechanical_crafting(
+	e,
+	itemOutputStack("minecraft:diamond_pickaxe", 1),
+	Object.assign(
+		{},
+		itemInputKey("A", "minecraft:diamond"),
+		itemInputTagKey("B", "c:rods/wooden")
+	),
+	[
+		"AAA",
+		" B ",
+		" B "
+	]
+)
+```
 ---
 ## Milling
 
@@ -135,6 +261,21 @@ Creates a milling recipe.
 -   **Time:** defined in ticks.
     
 -   **Typical use:** `wheat → flour`.
+
+-   **Code:**
+    
+
+```javascript
+milling(
+	e,
+	[
+		itemOutputStack("create:wheat_flour", 4),
+		itemOutputChanceStack("create:wheat_flour", 0.2, 2)
+	],
+	itemInput("minecraft:wheat"),
+	200
+);
+```
 ---
 ## Mixing
 
@@ -149,6 +290,21 @@ Creates a mixing recipe.
 -   **Heat:** may require `heated`, `superheated`, or none.
     
 -   **Typical use:** `wheat + cocoa → cookies`.
+
+-   **Code:**
+    
+
+```javascript
+mixing(
+	e,
+	[itemOutputStack("minecraft:cookie", 8)],
+	[
+		itemInput("minecraft:wheat"),
+		itemInput("minecraft:cocoa_beans")
+	],
+	"heated"
+);
+```
 ---
 ## Pressing
 
@@ -161,6 +317,17 @@ Creates a pressing recipe.
 -   **Input:** a single ingredient.
     
 -   **Typical use:** `ingot → metal plate`.
+
+-   **Code:**
+    
+
+```javascript
+pressing(
+	e,
+	itemOutput("minecraft:iron_plate"),
+	itemInput("minecraft:iron_ingot")
+)
+```
 ---
 ## Polishing
 
@@ -173,6 +340,17 @@ Creates a sandpaper polishing recipe.
 -   **Input:** a single ingredient.
     
 -   **Typical use:** `rose quartz → polished rose quartz`.
+
+-   **Code:**
+    
+
+```javascript
+polishing(
+	e,
+	itemOutput("minecraft:polished_quartz"),
+	itemInput("minecraft:quartz_block")
+)
+```
 ---
 ## Splashing
 
@@ -185,6 +363,17 @@ Creates a splashing recipe.
 -   **Input:** a single ingredient.
     
 -   **Typical use:** `sand → clay balls`.
+
+-   **Code:**
+    
+
+```javascript
+splashing(
+	e,
+	[itemOutputStack("minecraft:clay_ball", 4)],
+	itemInput("minecraft:sand")
+);
+```
 ---
 ## Sequenced Assembly
 
@@ -201,3 +390,22 @@ Creates a sequenced assembly recipe.
 -   **Loops:** number of sequence repetitions.
     
 -   **Processes:** list of steps (cutting, deploying, pressing, etc.).
+
+-   **Code:**
+    
+
+```javascript
+const transitionaPrecision = "create:incomplete_precision_mechanism"
+sequenced_assembly(
+	e,
+	[itemOutputStack("create:precision_mechanism", 1)],
+	itemInput("create:golden_sheet"),
+	itemOutput(transitionaPrecision),
+	5,
+	[
+		cuttingS(itemOutput(transitionaPrecision), itemInput(transitionaPrecision), 200),
+	    deployingS(itemOutput(transitionaPrecision), itemInput(transitionaPrecision), itemInput("minecraft:redstone"), false),
+	    pressingS(itemOutput(transitionaPrecision), itemInput(transitionaPrecision))
+	]
+);
+```
