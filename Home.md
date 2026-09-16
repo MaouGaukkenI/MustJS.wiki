@@ -55,21 +55,21 @@ Includes utilities for:
 
 Helper functions for creating JSON objects representing **item inputs and outputs**.
 
-**View Item Utilities →**
+[**View Item Utilities →**](Item-Functions)
 
 Includes:
 
--   Item outputs
+-   [Item outputs](Item-Functions#item-outputs)
     
--   Item outputs with stack sizes
+-   [Item outputs with stack sizes](Item-Functions#item-outputs)
     
--   Item outputs with chances
+-   [Item outputs with chances](Item-Functions#item-outputs)
     
--   Item inputs
+-   [Item inputs](Item-Functions#item-inputs)
     
--   Item inputs using tags
+-   [Item inputs using tags](Item-Functions#item-inputs)
     
--   Mechanical crafting input keys
+-   [Mechanical crafting input keys](Item-Functions#mechanical-crafting-inputs)
     
 
 ----------
@@ -78,13 +78,13 @@ Includes:
 
 Helper functions for creating JSON objects representing **fluid inputs and outputs**.
 
-**View Fluid Utilities →**
+[**View Fluid Utilities →**](Fluid-Functions)
 
 Includes:
 
--   Fluid inputs
+-   [Fluid inputs](Fluid-Functions#fluid-inputs)
     
--   Fluid outputs
+-   [Fluid outputs](Fluid-Functions#fluid-outputs)
     
 -   Millibucket-based quantities
     
