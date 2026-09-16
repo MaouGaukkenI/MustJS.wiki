@@ -115,7 +115,7 @@ The utility functions can be combined to create more complex recipes while keepi
 MustJS is intended to be used alongside **KubeJS** and provides helper functions specifically designed to simplify recipe creation.
 
 ```javascript
-ServerEvents.recipes(event => {
+ServerEvents.recipes(e => {
   // Your recipes here
 });
 
