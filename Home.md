@@ -59,17 +59,17 @@ Helper functions for creating JSON objects representing **item inputs and output
 
 Includes:
 
--   [Item outputs](Item-Functions#item-outputs)
+-   [Item outputs](Item-Functions#-item-outputs)
     
--   [Item outputs with stack sizes](Item-Functions#item-outputs)
+-   [Item outputs with stack sizes](Item-Functions#-item-outputs)
     
--   [Item outputs with chances](Item-Functions#item-outputs)
+-   [Item outputs with chances](Item-Functions#-item-outputs)
     
--   [Item inputs](Item-Functions#item-inputs)
+-   [Item inputs](Item-Functions#-item-inputs)
     
--   [Item inputs using tags](Item-Functions#item-inputs)
+-   [Item inputs using tags](Item-Functions#-item-inputs)
     
--   [Mechanical crafting input keys](Item-Functions#mechanical-crafting-inputs)
+-   [Mechanical crafting input keys](Item-Functions#-mechanical-crafting-inputs)
     
 
 ----------
@@ -82,9 +82,9 @@ Helper functions for creating JSON objects representing **fluid inputs and outpu
 
 Includes:
 
--   [Fluid inputs](Fluid-Functions#fluid-inputs)
+-   [Fluid inputs](Fluid-Functions#-fluid-inputs)
     
--   [Fluid outputs](Fluid-Functions#fluid-outputs)
+-   [Fluid outputs](Fluid-Functions#-fluid-outputs)
     
 -   Millibucket-based quantities
     
