@@ -1,4 +1,5 @@
 
+
 # 📘 MustJS
 
 **MustJS** is a utility library designed to simplify the creation of **Create recipes and recipe-related JSON objects** using KubeJS.
@@ -17,35 +18,35 @@ Functions for creating recipes using machines and processes from **Create**.
 
 Includes utilities for:
 
-[-   Compacting](Create-Functions-Compacting)
+- [Compacting](Create-Functions#Compacting)
     
--   Crushing
+- [Crushing](Create-Functions#Crushing)
     
--   Cutting
+- [Cutting](Create-Functions#Cutting)
     
--   Deploying
+- [Deploying](Create-Functions#Deployng)
     
--   Emptying
+- [Emptying](Create-Functions#Emptying)
     
--   Filling
+- [Filling](Create-Functions#Filling)
     
--   Haunting
+- [Haunting](Create-Functions#Haunting)
     
--   Item Application
+- [Item Application](Create-Functions#Item Application)
     
--   Mechanical Crafting
+- [Mechanical Crafting](Create-Functions#Mechanical Crafting)
     
--   Milling
+- [Milling](Create-Functions#Milling)
     
--   Mixing
+- [Mixing](Create-Functions#Mixing)
     
--   Pressing
+- [Pressing](Create-Functions#Pressing)
     
--   Polishing
+- [Polishing](Create-Functions#Polishing)
     
--   Splashing
+- [Splashing](Create-Functions#Splashing)
     
--   Sequenced Assembly
+- [Sequenced Assembly](Create-Functions#Sequenced Assembly)
     
 
 ----------
