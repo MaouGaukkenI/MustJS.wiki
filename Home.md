@@ -13,7 +13,7 @@ Explore the available utilities and functions below.
 
 Functions for creating recipes using machines and processes from **Create**.
 
-**View Create Functions →**
+[**View Create Functions →**](Create-Functions)
 
 Includes utilities for:
 
