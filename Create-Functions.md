@@ -55,6 +55,8 @@ Creates a deploying recipe.
 -   **Held:** item held by the deployer.
     
 -   **Keep:** defines if the held item is consumed or kept.
+
+-   **Typical use:** `andesite alloy(held) + log(base) → andesite casing`.
 ---
 ## Emptying
 
