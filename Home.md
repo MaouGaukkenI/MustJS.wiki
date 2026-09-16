@@ -18,35 +18,35 @@ Functions for creating recipes using machines and processes from **Create**.
 
 Includes utilities for:
 
-- [Compacting](Create-Functions#Compacting)
+- [Compacting](Create-Functions#compacting)
     
-- [Crushing](Create-Functions#Crushing)
+- [Crushing](Create-Functions#crushing)
     
-- [Cutting](Create-Functions#Cutting)
+- [Cutting](Create-Functions#cutting)
     
-- [Deploying](Create-Functions#Deployng)
+- [Deploying](Create-Functions#deploying)
     
-- [Emptying](Create-Functions#Emptying)
+- [Emptying](Create-Functions#emptying)
     
-- [Filling](Create-Functions#Filling)
+- [Filling](Create-Functions#filling)
     
-- [Haunting](Create-Functions#Haunting)
+- [Haunting](Create-Functions#haunting)
     
-- [Item Application](Create-Functions#Item Application)
+- [Item Application](Create-Functions#item-application)
     
-- [Mechanical Crafting](Create-Functions#Mechanical Crafting)
+- [Mechanical Crafting](Create-Functions#mechanical-crafting)
     
-- [Milling](Create-Functions#Milling)
+- [Milling](Create-Functions#milling)
     
-- [Mixing](Create-Functions#Mixing)
+- [Mixing](Create-Functions#mixing)
     
-- [Pressing](Create-Functions#Pressing)
+- [Pressing](Create-Functions#pressing)
     
-- [Polishing](Create-Functions#Polishing)
+- [Polishing](Create-Functions#polishing)
     
-- [Splashing](Create-Functions#Splashing)
+- [Splashing](Create-Functions#splashing)
     
-- [Sequenced Assembly](Create-Functions#Sequenced Assembly)
+- [Sequenced Assembly](Create-Functions#sequenced-assembly)
     
 
 ----------
