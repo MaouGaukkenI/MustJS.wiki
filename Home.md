@@ -17,7 +17,7 @@ Functions for creating recipes using machines and processes from **Create**.
 
 Includes utilities for:
 
--   Compacting
+[-   Compacting](Create-Functions-Compacting)
     
 -   Crushing
     
