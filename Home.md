@@ -19,35 +19,37 @@ Functions for creating recipes using machines and processes from **Create**.
 Includes utilities for:
 
 - [Compacting](Create-Functions#compacting)
-    
 - [Crushing](Create-Functions#crushing)
-    
 - [Cutting](Create-Functions#cutting)
-    
 - [Deploying](Create-Functions#deploying)
-    
 - [Emptying](Create-Functions#emptying)
-    
 - [Filling](Create-Functions#filling)
-    
 - [Haunting](Create-Functions#haunting)
-    
 - [Item Application](Create-Functions#item-application)
-    
 - [Mechanical Crafting](Create-Functions#mechanical-crafting)
-    
 - [Milling](Create-Functions#milling)
-    
 - [Mixing](Create-Functions#mixing)
-    
 - [Pressing](Create-Functions#pressing)
-    
 - [Polishing](Create-Functions#polishing)
-    
 - [Splashing](Create-Functions#splashing)
-    
 - [Sequenced Assembly](Create-Functions#sequenced-assembly)
     
+
+----------
+
+### 🔧 Create Utility Functions
+
+Higher-level utilities for creating multiple or specialized **Create recipes**.
+
+[**View Create Utility Functions →**](Create-Utility-Functions)
+
+Includes utilities for:
+
+- [Pressing Pairs](Create-Utility-Functions#pressing-pairs)
+- [Sequence Deploy](Create-Utility-Functions#sequence-deploy)
+- [Processor Forge](Create-Utility-Functions#processor-forge)
+- [Enderiam Tier](Create-Utility-Functions#enderiam-tier)
+- [Saw Recipe](Create-Utility-Functions#saw-recipe)
 
 ----------
 
@@ -92,15 +94,10 @@ Helper functions for creating JSON objects representing **item inputs and output
 Includes:
 
 -   [Item outputs](Item-Functions#-item-outputs)
-    
 -   [Item outputs with stack sizes](Item-Functions#-item-outputs)
-    
 -   [Item outputs with chances](Item-Functions#-item-outputs)
-    
 -   [Item inputs](Item-Functions#-item-inputs)
-    
 -   [Item inputs using tags](Item-Functions#-item-inputs)
-    
 -   [Mechanical crafting input keys](Item-Functions#-mechanical-crafting-inputs)
     
 
@@ -115,9 +112,7 @@ Helper functions for creating JSON objects representing **fluid inputs and outpu
 Includes:
 
 -   [Fluid inputs](Fluid-Functions#-fluid-inputs)
-    
 -   [Fluid outputs](Fluid-Functions#-fluid-outputs)
-    
 -   Millibucket-based quantities
     
 ----------
