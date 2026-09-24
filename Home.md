@@ -120,6 +120,24 @@ Includes:
     
 -   Millibucket-based quantities
     
+----------
+
+### 🛠️ Recipe Management Functions
+
+Functions for removing and modifying existing recipes using KubeJS.
+
+[**View Recipe Management Functions →**](Recipe-Management-Functions)
+
+Includes utilities for:
+
+- [Remove Output](Recipe-Management-Functions#remove-output)
+- [Remove Input](Recipe-Management-Functions#remove-input)
+- [Remove Mod](Recipe-Management-Functions#remove-mod)
+- [Remove Type](Recipe-Management-Functions#remove-type)
+- [Remove ID](Recipe-Management-Functions#remove-id)
+- [Replace Input](Recipe-Management-Functions#replace-input)
+- [Replace Output](Recipe-Management-Functions#replace-output)
+- [Replace Item](Recipe-Management-Functions#replace-item)
 
 ----------
 
