@@ -64,6 +64,25 @@ Includes utilities for:
 - [Charger](Applied-Functions#charger)
 
 ----------
+
+### 🟩 Minecraft Functions
+
+Functions for creating recipes using **Minecraft's native recipe systems** and modifying item tags through KubeJS.
+
+[**View Minecraft Functions →**](Minecraft-Functions)
+
+Includes utilities for:
+
+- [Smelting](Minecraft-Functions#smelting)
+- [Blasting](Minecraft-Functions#blasting)
+- [Smoking](Minecraft-Functions#smoking)
+- [Shaped Crafting](Minecraft-Functions#shaped-crafting)
+- [Shapeless Crafting](Minecraft-Functions#shapeless-crafting)
+- [Stonecutting](Minecraft-Functions#stonecutting)
+- [Smithing](Minecraft-Functions#smithing)
+- [Add Tag](Minecraft-Functions#add-tag)
+
+----------
 ### 📦 Item Utilities
 
 Helper functions for creating JSON objects representing **item inputs and outputs**.
