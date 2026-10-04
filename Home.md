@@ -138,6 +138,7 @@ Includes utilities for:
 - [Replace Input](Recipe-Management-Functions#replace-input)
 - [Replace Output](Recipe-Management-Functions#replace-output)
 - [Replace Item](Recipe-Management-Functions#replace-item)
+- [Replace Mod Input](Recipe-Management-Functions#replace-mod-input)
 
 ----------
 
