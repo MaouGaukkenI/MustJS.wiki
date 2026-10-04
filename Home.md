@@ -50,6 +50,9 @@ Includes utilities for:
 - [Processor Forge](Create-Utility-Functions#processor-forge)
 - [Enderiam Tier](Create-Utility-Functions#enderiam-tier)
 - [Saw Recipe](Create-Utility-Functions#saw-recipe)
+- [Smithing Deploying](Create-Utility-Functions#smithing-deploying)
+- [Portable Base Recipe](Create-Utility-Functions#portable-base-recipe)
+- [Tag Saw Converter](Create-Utility-Functions#tag-saw-converter-recipe)
 
 ----------
 
