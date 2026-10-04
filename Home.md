@@ -86,6 +86,8 @@ Includes utilities for:
 - [Stonecutting](Minecraft-Functions#stonecutting)
 - [Smithing](Minecraft-Functions#smithing)
 - [Add Tag](Minecraft-Functions#add-tag)
+- [Alternate](Minecraft-Functions#alternate)
+
 
 ----------
 ### 📦 Item Utilities
