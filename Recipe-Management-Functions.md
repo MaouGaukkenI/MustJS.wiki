@@ -197,3 +197,60 @@ ReplaceItem(
 This function combines `ReplaceInput()` and `ReplaceOutput()`.
 
 ---
+
+## Replace Mod Input
+
+Replaces a specified recipe input only in recipes belonging to a specific mod.
+
+* **Filter:** recipe mod and recipe input.
+
+* **Mod:** mod identifier used to filter the recipes.
+
+* **Search:** input item or ingredient identifier.
+
+* **Replacement:** new item or ingredient.
+
+* **Scope:** only recipes from the specified mod that contain the specified input.
+
+* **Typical use:** replacing an ingredient used by a specific mod without affecting recipes from other mods.
+
+* **Code:**
+
+```javascript
+ReplaceModInput(
+    e,
+    "create",
+    "minecraft:dried_kelp",
+    "createmechanisms:rubber"
+);
+```
+
+Only recipes that match both the specified mod and input are affected.
+
+For example, the following:
+
+```javascript
+ReplaceModInput(
+    e,
+    "create",
+    "minecraft:dried_kelp",
+    "createmechanisms:rubber"
+);
+```
+
+replaces `minecraft:dried_kelp` with `createmechanisms:rubber` in recipes belonging to the `create` mod, while recipes from other mods remain unchanged.
+
+Internally, the function uses the mod and input as recipe filters:
+
+```javascript
+e.replaceInput(
+    {
+        mod: mod,
+        input: input
+    },
+    input,
+    Ingredient.of(new_input)
+);
+```
+
+The `new_input` value is converted into a KubeJS ingredient using `Ingredient.of()`.
