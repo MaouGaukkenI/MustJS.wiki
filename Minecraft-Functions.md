@@ -238,3 +238,53 @@ addTag(
 ```
 
 ---
+## Alternate
+
+Creates two shapeless crafting recipes that allow two items to be converted into each other.
+
+* **Machine:** crafting table.
+
+* **Output:** each item is used as the output of the opposite conversion.
+
+* **Inputs:** two items that can be converted into each other.
+
+* **Direction:** creates recipes in both directions.
+
+* **Amount:** each recipe requires one input item.
+
+* **Typical use:** creating interchangeable items or alternative forms of the same material.
+
+* **Code:**
+
+```javascript
+alternate(
+    e,
+    "minecraft:iron_ingot",
+    "minecraft:iron_nugget"
+);
+```
+
+This generates two shapeless recipes:
+
+```text
+iron nugget → iron ingot
+iron ingot  → iron nugget
+```
+
+The function internally creates both recipes using `shapeless()`:
+
+```javascript
+shapeless(
+    e,
+    itemOutput(item_a),
+    [itemInput(item_b)]
+);
+
+shapeless(
+    e,
+    itemOutput(item_b),
+    [itemInput(item_a)]
+);
+```
+
+This allows both items to be used as alternatives to each other.
