@@ -148,10 +148,10 @@ Creates a Minecraft shapeless crafting recipe.
 ```javascript
 shapeless(
     e,
-    itemOutput("minecraft:stick"),
+    itemOutputStack("minecraft:stick", 4),
     [
-        itemInput("minecraft:planks"),
-        itemInput("minecraft:planks")
+        itemInputTag("minecraft:planks"),
+        itemInputTag("minecraft:planks")
     ]
 );
 ```
