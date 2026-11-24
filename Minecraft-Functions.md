@@ -227,14 +227,12 @@ Adds items to a Minecraft item tag.
 * **Code:**
 
 ```javascript
-addTag(
-    e,
-    "c:ingots/iron",
-    [
+ServerEvents.tags("item", e => {
+    addTag(e, "mustjs:example_materials", [
         "minecraft:iron_ingot",
-        "examplemod:iron_ingot"
-    ]
-);
+        "minecraft:copper_ingot"
+    ]);
+});
 ```
 
 ---
