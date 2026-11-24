@@ -159,16 +159,24 @@ Includes utilities for:
 A typical MustJS recipe can be created using the provided utility functions:
 
 ```javascript
-compacting(
-  itemOutput("minecraft:iron_ingot"),
-  [
-    itemInput("minecraft:iron_nugget"),
-    itemInput("minecraft:iron_nugget"),
-    itemInput("minecraft:iron_nugget")
-  ],
-  "heated"
-);
-
+ServerEvents.recipes(e => {
+    compacting(
+        e,
+        itemOutput("minecraft:iron_ingot"),
+        [
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget"),
+            itemInput("minecraft:iron_nugget")
+        ],
+        false
+    );
+});
 ```
 
 The utility functions can be combined to create more complex recipes while keeping the recipe definitions simple and readable.
