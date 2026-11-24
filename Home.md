@@ -56,6 +56,31 @@ Includes utilities for:
 
 ----------
 
+### ✨ Ars Nouveau Functions
+
+Helpers for Ars Nouveau recipes, glyphs, enchantments, entity dispelling, crushing, and caster tomes.
+
+- [Ars Nouveau Functions](Ars-Nouveau-Functions)
+- [Ars Nouveau Utilities](Ars-Nouveau-Utilities)
+
+Includes:
+
+- Enchanting Apparatus
+- Imbuement
+- Budding Conversion
+- Scry Ritual
+- Glyph Recipes
+- Enchantment Recipes
+- Dispel Entity
+- Crushing Recipes
+- RGB Colors
+- Caster Tomes
+- Crushing Output Objects
+
+Register recipes inside `ServerEvents.recipes(e => { ... })`.
+
+----------
+
 ### 🔷 Applied Energistics 2 Functions
 
 Functions for creating recipes using systems and machines from Applied Energistics 2 (AE2).
