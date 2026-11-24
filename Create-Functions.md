@@ -323,10 +323,10 @@ Creates a pressing recipe.
 
 ```javascript
 pressing(
-	e,
-	itemOutput("minecraft:iron_plate"),
-	itemInput("minecraft:iron_ingot")
-)
+        e,
+        itemOutput("create:iron_sheet"),
+        itemInput("minecraft:iron_ingot")
+    );
 ```
 ---
 ## Polishing
@@ -346,10 +346,10 @@ Creates a sandpaper polishing recipe.
 
 ```javascript
 polishing(
-	e,
-	itemOutput("minecraft:polished_quartz"),
-	itemInput("minecraft:quartz_block")
-)
+        e,
+        itemOutput("create:polished_rose_quartz"),
+        itemInput("create:rose_quartz")
+    );
 ```
 ---
 ## Splashing
