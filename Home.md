@@ -70,6 +70,18 @@ Includes utilities for:
 
 ----------
 
+### 🎁 LootJS Functions
+
+Helpers for creating loot tables, configuring entries and pools, and modifying generated loot.
+
+- [LootJS Functions](LootJS-Functions#lootjs-functions): table creation, lookup, and modification.
+- [LootJS Utilities](LootJS-Functions#lootjs-utilities): entries, pools, conditions, functions, and filters.
+- [LootJS Modifiers](LootJS-Functions#lootjs-modifiers): entity drops, block drops, and table modifiers.
+
+Requires LootJS. Use `LootJS.lootTables` for table definitions and `LootJS.modifiers` for loot modifiers.
+
+----------
+
 ### 🟩 Minecraft Functions
 
 Functions for creating recipes using **Minecraft's native recipe systems** and modifying item tags through KubeJS.
